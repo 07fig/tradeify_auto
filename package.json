@@ -1,0 +1,14 @@
+{
+  "name": "boomlify-tradeify-automate",
+  "version": "1.0.0",
+  "description": "Playwright automation to generate a temporary email on boomlify.com and sign up on app-f.tradeify.co",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.49.0"
+  }
+}
